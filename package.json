@@ -1,0 +1,13 @@
+{
+  "name": "ai-music-competition-root",
+  "version": "1.0.0",
+  "description": "Root package for AI Music Competition Platform",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "start:backend": "npm run dev --prefix backend",
+    "start:frontend": "npm run dev --prefix frontend",
+    "dev": "npx -y concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "build": "npm run install:all && npm run build --prefix frontend",
+    "start": "node backend/server.js"
+  }
+}
