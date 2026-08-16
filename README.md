@@ -8,12 +8,9 @@ Participants can write lyrics, use prompt engineering to get AI lyrics assistanc
 
 ## 🌟 Key Features
 
-1. **AI Vocal Generator**: Generates natural-sounding vocals from lyrics using a free, unlimited, natural speech engine (no API key required).
-2. **Dynamic Client-Side Mixer**: Uses the browser's `OfflineAudioContext` to combine backing instrumentals and vocal tracks with fade-outs. It runs instantly, consumes zero server resources, and is 100% free.
-3. **AI Lyrics Co-Writer**: An LLM-powered helper inside the workspace that uses Google's free Gemini API to draft and rhyme lyrics based on short prompts.
-4. **Live Leaderboard**: Real-time event screen showing active counts, ranks, and track players.
-5. **Admin Controls**: Create and manage competition stages (Pending -> Submissions Active -> Voting Arena Open -> Completed).
-6. **Smart Voting Regulations**: Prevents team accounts from voting for their own song, while allowing public voters to sign up and vote.
+1. **Live Leaderboard**: Real-time event screen showing active counts, ranks, and track players.
+2. **Admin Controls**: Create and manage competition stages (Pending -> Submissions Active -> Voting Arena Open -> Completed).
+3. **Smart Voting Regulations**: Prevents team accounts from voting for their own song, while allowing public voters to sign up and vote.
 
 ---
 
